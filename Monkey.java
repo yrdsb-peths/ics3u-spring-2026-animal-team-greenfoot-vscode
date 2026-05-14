@@ -12,6 +12,7 @@ public class Monkey extends Actor
     {
         for(int i = 0; i < idle.length; i++)
         {
+<<<<<<< HEAD
             idle[i] = new GreenfootImage("monkey_idle/idle" + i + ".png");
             idle[i].scale(90, 70);
         }
@@ -19,20 +20,44 @@ public class Monkey extends Actor
         setImage(idle[0]);
     }
 
+=======
+        idle[i] = new GreenfootImage("monkey_idle/idle" + i + ".png");
+        setImage(idle[0]);
+        }
+    }
+    
+    int imageIndex = 0;
+    public void animateMonkey()
+    {
+        setImage(idle[imageIndex]);
+        imageIndex = (imageIndex) + 1 % idle.length;
+    }
+    
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
     public void act()
     {
         if(Greenfoot.isKeyDown("left"))
         {
+<<<<<<< HEAD
             setLocation(getX() - 5, getY());
         }
         else if(Greenfoot.isKeyDown("right"))
         {
             setLocation(getX() + 5, getY());
+=======
+            move(-5);
+
+        }
+        else if(Greenfoot.isKeyDown("right"))
+        {
+            move(5);
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
         }
 
         eat();
         animateMonkey();
     }
+<<<<<<< HEAD
 
     public void animateMonkey()
     {
@@ -45,6 +70,9 @@ public class Monkey extends Actor
         }
     }
 
+=======
+    
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
     public void eat()
     {
         if(isTouching(Banana.class))
