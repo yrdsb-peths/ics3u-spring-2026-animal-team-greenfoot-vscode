@@ -10,8 +10,6 @@ public class MyWorld extends World
 {
     public int score = 0;
     Label scoreLabel;
-    int level = 1;
-    
     /**
      * Constructor for objects of class MyWorld.
      * 
@@ -40,16 +38,11 @@ public class MyWorld extends World
     {
         score++;
         scoreLabel.setValue(score);
-        if(score % 5 == 0)
-        {
-            level++;
-        }
     }
     
     public void createBanana()
     {
         Banana b = new Banana();
-        b.setSpeed(level);
         int x = Greenfoot.getRandomNumber(600);
         int y = 0;
         addObject(b, x, y);

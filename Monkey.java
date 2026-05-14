@@ -10,18 +10,16 @@ public class Monkey extends Actor
 {
     
     GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
-    GreenfootImage[] idleRight = new GreenfootImage[8];
-    GreenfootImage[] idleLeft = new GreenfootImage[8];
+    GreenfootImage[] idle = new GreenfootImage[8];
     
-    String facing = "right";
-    SimpleTimer animationTimer = new SimpleTimer();
     public Monkey()
     {
-        for(int i = 0; i < idleRight.length; i++)
+        for(int i = 0; i < idle.length; i++)
         {
-            idleRight[i] = new GreenfootImage("monkey_idle/idle" + i + ".png");
-            idleRight[i].scale(90,70);
+        idle[i] = new GreenfootImage("monkey_idle/idle" + i + ".png");
+        setImage(idle[0]);
         }
+<<<<<<< HEAD
         
         for(int i = 0; i < idleLeft.length; i++)
         {
@@ -34,26 +32,15 @@ public class Monkey extends Actor
         
         setImage(idleRight[0]);
         
+=======
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
     }
     
     int imageIndex = 0;
     public void animateMonkey()
     {
-        if(animationTimer.millisElapsed() < 75)
-        {
-            return;
-        }
-        animationTimer.mark();
-        if(facing.equals("right"))
-        {
-            setImage(idleRight[imageIndex]);
-            imageIndex = (imageIndex + 1)% idleRight.length;
-        }
-        else
-        {
-            setImage(idleLeft[imageIndex]);
-            imageIndex = (imageIndex + 1)% idleLeft.length;
-        }
+        setImage(idle[imageIndex]);
+        imageIndex = (imageIndex) + 1 % idle.length;
     }
     
     public void act()
@@ -62,19 +49,18 @@ public class Monkey extends Actor
         if(Greenfoot.isKeyDown("left"))
         {
             move(-5);
-            facing = "left";
+
         }
         else if(Greenfoot.isKeyDown("right"))
         {
             move(5);
-            facing = "right";
         }
         
         eat();
         
         animateMonkey();
     }
-
+    
     public void eat()
     {
         if(isTouching(Banana.class)){
