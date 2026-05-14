@@ -4,10 +4,14 @@ public class Monkey extends Actor
 {
     GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
     GreenfootImage[] idle = new GreenfootImage[8];
+<<<<<<< HEAD
 
     int imageIndex = 0;
     int animationCounter = 0;
 
+=======
+    
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
     public Monkey()
     {
         for(int i = 0; i < idle.length; i++)
