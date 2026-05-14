@@ -8,6 +8,7 @@ import greenfoot.*;  // (World, Actor, GreenfootImage, Greenfoot and MouseInfo)
  */
 public class Monkey extends Actor
 {
+    
     GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
     GreenfootImage[] idleRight = new GreenfootImage[8];
     GreenfootImage[] idleLeft = new GreenfootImage[8];
@@ -32,6 +33,7 @@ public class Monkey extends Actor
         animationTimer.mark();
         
         setImage(idleRight[0]);
+        
     }
     
     int imageIndex = 0;
