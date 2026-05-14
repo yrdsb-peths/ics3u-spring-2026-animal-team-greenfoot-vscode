@@ -10,10 +10,16 @@ public class Monkey extends Actor
 {
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     
     GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
     GreenfootImage[] idle = new GreenfootImage[8];
     
+=======
+    GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
+    GreenfootImage[] idle = new GreenfootImage[8];
+    
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
 =======
     GreenfootSound monkeySound = new GreenfootSound("u_zpj3vbdres-monkey-128368.mp3");
     GreenfootImage[] idle = new GreenfootImage[8];
@@ -34,6 +40,7 @@ public class Monkey extends Actor
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
         
         for(int i = 0; i < idleLeft.length; i++)
         {
@@ -46,6 +53,8 @@ public class Monkey extends Actor
         
         setImage(idleRight[0]);
         
+=======
+>>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
 =======
 >>>>>>> parent of 3190cbe (adding level and make the droping speed faster)
 =======
